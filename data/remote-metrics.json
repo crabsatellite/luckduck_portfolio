@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-23T00:36:34.745Z",
+  "fetched_at": "2026-12-24T00:36:16.287Z",
   "sources": {
     "curseforge": {
       "status": "ok",
@@ -28,7 +28,7 @@
         "slug": "hotbath",
         "title": "Hot Bath",
         "url": "https://www.curseforge.com/minecraft/mc-mods/hotbath",
-        "downloads": 2901522,
+        "downloads": 2904442,
         "thumbnail": "https://media.forgecdn.net/avatars/thumbnails/1659/486/256/256/639057238931792096.png",
         "created_at": "2023-05-08T09:53:08.14Z",
         "updated_at": null,
@@ -40,7 +40,7 @@
         "slug": "instantworldmirror",
         "title": "InstantWorldMirror",
         "url": "https://www.curseforge.com/minecraft/mc-mods/instantworldmirror",
-        "downloads": 3468,
+        "downloads": 3470,
         "thumbnail": "https://media.forgecdn.net/avatars/thumbnails/1652/813/256/256/639054207954809355.png",
         "created_at": "2026-01-31T11:22:45.67Z",
         "updated_at": null,
@@ -227,10 +227,10 @@
       "snapshot_url": "https://web.archive.org/web/20261025105243/https://www.curseforge.com/minecraft/mc-mods/hotbath",
       "snapshot_at": "2026-10-25T10:52:43Z",
       "status": "stale",
-      "checked_at": "2026-12-23T00:36:40.332Z",
+      "checked_at": "2026-12-24T00:36:20.538Z",
       "error": {
         "message": "HTTP 429: <!doctype html>\n<html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>429 Too Many Requests</title></head>\n<body style=\"font-family: sans-serif;",
-        "at": "2026-12-23T00:36:49.261Z"
+        "at": "2026-12-24T00:36:23.691Z"
       }
     },
     "instantworldmirror": {
@@ -242,10 +242,10 @@
       "snapshot_url": "https://web.archive.org/web/20260406152700/https://www.curseforge.com/minecraft/mc-mods/instantworldmirror",
       "snapshot_at": "2026-04-06T15:27:00Z",
       "status": "stale",
-      "checked_at": "2026-12-23T00:36:50.761Z",
+      "checked_at": "2026-12-24T00:36:25.191Z",
       "error": {
         "message": "HTTP 429: <!doctype html>\n<html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>429 Too Many Requests</title></head>\n<body style=\"font-family: sans-serif;",
-        "at": "2026-12-23T00:36:57.990Z"
+        "at": "2026-12-24T00:36:25.842Z"
       }
     }
   }
